@@ -12,7 +12,7 @@ import org.springframework.web.bind.annotation.GetMapping;
 public class PrimeiraController { // Classe
     /*
     ***** Métodos de acesso HTTP *****
-    GET - Busca uma inforrmação
+    GET - Busca uma informação
     POST - Adiciona um informação
     PUT - Altera uma informação
     DELETE - Remove uma informação
