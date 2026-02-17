@@ -20,8 +20,8 @@ public class UsuarioController {
     
     @PostMapping("/")
   
-    public void create(@RequestBody ModeloUsuario modeloUsuario){ // Dados do usuário
-        System.out.println(modeloUsuario.name);
+    public void create(@RequestBody ModeloUsuario modeloUsuario){ 
+        System.out.println(modeloUsuario.getUsername()); // Dados do usuário
     }
 
     
