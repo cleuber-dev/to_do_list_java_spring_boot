@@ -1,10 +1,21 @@
 package cleuber_dev.com.github.ToDoList.Usuario;
 
+import lombok.Data;
+
+@Data // Define todos os get e set para todos os atributos(código limpo)
 public class ModeloUsuario {
     private String username;
     private String name;
     private String password;   
-    
+
+}
+
+/*  
+    Métodos
+    get -> busca valor do atributo
+    set -> insere valor do atributo
+
+
     public void setUsername(String username) {
         this.username = username;
     }
@@ -28,15 +39,12 @@ public class ModeloUsuario {
     public String getPassword() {
         return password;
     }
+*/
 
-}
 
-/* 
-    Métodos
-    get -> busca valor do atributo
-    set -> inserir valor do atributo
+    
 
-*/ 
+
 
 
 
