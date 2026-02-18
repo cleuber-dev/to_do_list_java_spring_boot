@@ -1,12 +1,29 @@
 package cleuber_dev.com.github.ToDoList.Usuario;
 
+import java.time.LocalDateTime;
+import java.util.UUID;
+
+import org.hibernate.annotations.CreationTimestamp;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.Id;
 import lombok.Data;
 
 @Data // Define todos os get e set para todos os atributos(código limpo)
+@Entity(name = "tab_usuario") // Criação da tabela usuario
 public class ModeloUsuario {
+
+    @Id // id chave primária
+    @GeneratedValue(generator = "UUID") // Auto incremento id
+
+    private UUID id;
     private String username;
     private String name;
     private String password;   
+
+    @CreationTimestamp // Informação de quando foi criado a tabela
+    private LocalDateTime createdAt;
 
 }
 
