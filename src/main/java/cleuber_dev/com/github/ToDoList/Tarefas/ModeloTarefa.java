@@ -21,7 +21,7 @@ public class ModeloTarefa {
     private String description;
     @Column(length = 50) // máximo 50 caracteres para o título
     private String title;
-    private LocalDateTime startAt;
+    private LocalDateTime startAt;  // yyyy-mm-ddTHH:mm:ss
     private LocalDateTime endAt;
     @Column(length = 25)
     private String priority;
