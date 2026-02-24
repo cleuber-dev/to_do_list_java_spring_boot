@@ -2,11 +2,9 @@ package cleuber_dev.com.github.ToDoList.Filtro;
 
 import java.io.IOException;
 import java.util.Base64;
-
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Component;
 import org.springframework.web.filter.OncePerRequestFilter;
-
 import at.favre.lib.crypto.bcrypt.BCrypt;
 import cleuber_dev.com.github.ToDoList.Usuario.IUsuarioRepositorio;
 import jakarta.servlet.FilterChain;
@@ -42,6 +40,7 @@ public class FiltroTarefa extends OncePerRequestFilter {
 
                     // Validar usuário
                     var usuario = this.usuarioRepositorio.findByUsername(username);
+                    
                     if (usuario == null){
                         response.sendError(401, "Usuário não autorizado!");
                     }

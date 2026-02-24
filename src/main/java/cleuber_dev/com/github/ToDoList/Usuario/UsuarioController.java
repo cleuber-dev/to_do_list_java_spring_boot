@@ -11,7 +11,6 @@ import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.PostMapping;
 
-
 /*
     ***** Modificadores de Classe *****
     Public
@@ -32,6 +31,7 @@ public class UsuarioController {
     public ResponseEntity create(@RequestBody ModeloUsuario modeloUsuario){ 
         
         var usuario = this.usuarioRepositorio.findByUsername(modeloUsuario.getUsername());
+        
         if(usuario != null){
             
             return ResponseEntity.status(HttpStatus.BAD_REQUEST).body("Usuário já cadastrado");
