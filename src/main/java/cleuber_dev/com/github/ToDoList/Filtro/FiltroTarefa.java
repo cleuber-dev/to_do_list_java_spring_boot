@@ -25,7 +25,7 @@ public class FiltroTarefa extends OncePerRequestFilter {
 
                 var serletPatch = request.getServletPath();
 
-                if (serletPatch.equals("/tarefas/")) {
+                if (serletPatch.startsWith("/tarefas/")) {
                     // verificar autenticação
                     var autorizacao = request.getHeader("Authorization"); 
                     var authEncoded = autorizacao.substring("Basic".length()).trim();
