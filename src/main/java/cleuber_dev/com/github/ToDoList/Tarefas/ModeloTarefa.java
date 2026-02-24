@@ -30,6 +30,12 @@ public class ModeloTarefa {
     @CreationTimestamp
     private LocalDateTime createdAt;
    
+    public void setTitle(String title) throws Exception{
+        if (title.length() > 50) {
+            throw new Exception("O campo title possui mais de 50 caracteres");
+        }
+        this.title = title;
+    }
    
 
 }
